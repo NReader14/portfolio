@@ -1,0 +1,107 @@
+.about-page {
+    padding: 0 1.25rem 3.5rem;
+}
+
+.about-page-title {
+    position: static;
+    margin: 2rem 0;
+    text-align: center;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    color: var(--text);
+}
+
+.about-card {
+    width: min(85%, 860px);
+    margin: 0 auto;
+    padding: 2rem 2.25rem;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+}
+
+.about-intro {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.about-name {
+    margin: 0 0 0.85rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    color: var(--text);
+}
+
+.about-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+}
+
+.about-pill {
+    padding: 0.45rem 0.95rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text);
+    background-color: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 0.65rem;
+}
+
+.about-text {
+    margin: 0 0 1rem;
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--text);
+    text-align: center;
+}
+
+.about-divider {
+    height: 1px;
+    margin: 1.75rem 0;
+    background-color: var(--border);
+}
+
+.about-subheading {
+    margin: 0 0 1rem;
+    text-align: center;
+    font-size: 1.35rem;
+    color: var(--text);
+}
+
+.about-focus-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.about-focus-item {
+    padding: 1.15rem;
+    background-color: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+}
+
+.about-focus-item h4 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    color: var(--link);
+}
+
+.about-focus-item p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+    .about-card {
+        width: 92%;
+        padding: 1.5rem;
+    }
+
+    .about-focus-grid {
+        grid-template-columns: 1fr;
+    }
+}
